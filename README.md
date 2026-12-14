@@ -43,6 +43,10 @@ python3 build.py      # 生成 index.html
 node test-perft.js    # 规则回归
 ```
 
+## 开发日志
+
+开发进度、IE11 兼容笔记与决策记录放在 [`backstage` 分支](https://github.com/yelina123/dual-chess-touch/tree/backstage/backstage)。
+
 ## 许可
 
 GPLv3。规则引擎改自 [Kindle-chess](https://github.com/yelina123/Kindle-chess)。
