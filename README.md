@@ -1,5 +1,7 @@
 # 对弈 · 双人棋室
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 单文件双人同屏棋类网页：左侧棋盘，右侧棋谱与控制面板；支持国际象棋与中国象棋，可逐步复盘。
 
 ## 玩法
